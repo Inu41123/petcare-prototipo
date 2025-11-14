@@ -1,0 +1,49 @@
+/* Estilos solo para el index.html */
+
+/*
+  Usamos CSS moderno (flexbox) para el layout principal.
+  El body será el contenedor flex.
+*/
+body {
+    display: flex;
+    min-height: 100vh; /* Asegura que la app ocupe al menos toda la pantalla */
+    overflow-x: hidden; /* Evita el scroll horizontal */
+}
+
+/*
+  El contenedor de nuestra app será el único hijo directo del body
+  y ocupará todo el espacio.
+*/
+.app-container {
+    display: flex;
+    width: 100%;
+}
+
+/*
+  Estilos de la barra lateral (Sidebar)
+*/
+#sidebar {
+    width: 280px; /* Ancho fijo para la barra lateral */
+    min-height: 100vh; /* Altura completa */
+    /* position: fixed; ... podrías hacerlo fijo si quisieras */
+}
+
+/*
+  Estilos del área de contenido principal
+*/
+#content {
+    flex-grow: 1; /* El contenido toma todo el espacio restante */
+    background-color: #f8f9fa; /* Un fondo gris claro */
+    overflow-y: auto; /* Permite scroll solo en el área de contenido */
+}
+
+/*
+  Estilos para los links de navegación en el menú
+*/
+.nav-link {
+    cursor: pointer; /* Cambia el cursor para indicar que es clickeable */
+}
+
+.nav-link i {
+    margin-right: 10px; /* Espacio entre el ícono y el texto */
+}

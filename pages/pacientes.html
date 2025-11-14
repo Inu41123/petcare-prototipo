@@ -1,0 +1,85 @@
+<div class="container-fluid">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h1 class="h3 mb-0 text-gray-800">
+            <i class="bi bi-people-fill me-2"></i> Gestión de Pacientes
+        </h1>
+        <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modalNuevoPaciente">
+            <i class="bi bi-plus-lg me-1"></i> Nuevo Paciente
+        </button>
+    </div>
+
+    <div class="card shadow-sm">
+        <div class="card-header bg-light">
+            <h6 class="m-0 font-weight-bold text-primary">Pacientes Registrados</h6>
+        </div>
+        <div class="card-body">
+            <div class="table-responsive">
+                <table class="table table-hover">
+                    <thead>
+                        <tr>
+                            <th>Nombre (Mascota)</th>
+                            <th>Dueño</th>
+                            <th>Teléfono</th>
+                            <th>Especie</th>
+                            <th>ID</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody id="lista-pacientes">
+                        <tr>
+                            <td>Firulais</td>
+                            <td>Juan Pérez</td>
+                            <td>55-1234-5678</td>
+                            <td>Perro</td>
+                            <td>1</td>
+                            <td>...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="modalNuevoPaciente" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Registrar Nuevo Paciente</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            
+            <form id="form-nuevo-paciente">
+                <div class="modal-body">
+                    <div class="row g-3">
+                        <h6 class="text-muted">Información del Paciente</h6>
+                        <div class="col-md-6">
+                            <label for="paciente-nombre" class="form-label">Nombre (Mascota)</label>
+                            <input type="text" class="form-control" id="paciente-nombre" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label for="paciente-especie" class="form-label">Especie</label>
+                            <input type="text" class="form-control" id="paciente-especie" placeholder="Ej. Perro, Gato, Ave">
+                        </div>
+
+                        <hr class="my-2">
+                        <h6 class="text-muted">Información del Dueño</h6>
+                        <div class="col-md-6">
+                            <label for="paciente-dueno" class="form-label">Nombre del Dueño</label>
+                            <input type="text" class="form-control" id="paciente-dueno" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label for="paciente-telefono" class="form-label">Teléfono</label>
+                            <input type="tel" class="form-control" id="paciente-telefono">
+                        </div>
+                    </div>
+                    <input type="hidden" id="paciente-edit-id">
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+                    <button type="submit" class="btn btn-primary">Guardar Paciente</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

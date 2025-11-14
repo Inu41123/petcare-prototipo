@@ -1,0 +1,72 @@
+<div class="container-fluid">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h1 class="h3 mb-0 text-gray-800">
+            <i class="bi bi-receipt-cutoff me-2"></i> Facturación y Cobros
+        </h1>
+        <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modalNuevaFactura">
+            <i class="bi bi-plus-lg me-1"></i> Generar Cobro
+        </button>
+    </div>
+
+    <div class="card shadow-sm">
+        <div class="card-header bg-light">
+            <h6 class="m-0 font-weight-bold text-primary">Registros de Facturación</h6>
+        </div>
+        <div class="card-body">
+            <div class="table-responsive">
+                <table class="table table-hover align-middle">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Fecha</th>
+                            <th>Paciente</th>
+                            <th>Concepto</th>
+                            <th>Monto</th>
+                            <th>Estado</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody id="lista-facturas">
+                        </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="modalNuevaFactura" tabindex="-1">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Generar Nuevo Cobro</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            
+            <form id="form-nueva-factura">
+                <div class="modal-body">
+                    <div class="row g-3">
+                        <div class="col-12">
+                            <label for="factura-paciente" class="form-label">Paciente</label>
+                            <input type="text" class="form-control" id="factura-paciente" placeholder="Nombre de mascota o dueño" required>
+                        </div>
+                        <div class="col-12">
+                            <label for="factura-concepto" class="form-label">Concepto</label>
+                            <input type="text" class="form-control" id="factura-concepto" placeholder="Ej. Consulta, Vacunación, Medicamento" required>
+                        </div>
+                        <div class="col-12">
+                            <label for="factura-monto" class="form-label">Monto (USD)</label>
+                            <div class="input-group">
+                                <span class="input-group-text">$</span>
+                                <input type="number" class="form-control" id="factura-monto" step="0.01" min="0" required>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+                    <button type="submit" class="btn btn-primary">Guardar Cobro</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

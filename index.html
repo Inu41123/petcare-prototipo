@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-M">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetCare - Iniciar Sesión</title>
+    <link rel="stylesheet" href="assets/css/login.css">
+</head>
+<body>
+
+    <div class="login-container">
+        <h2>Bienvenido a PetCare</h2>
+        <p>Selecciona tu rol para ingresar al sistema.</p>
+        
+        <form id="login-form">
+            <label for="rol">Rol de Usuario:</label>
+            <select id="rol" required>
+                <option value="">-- Selecciona un rol --</option>
+                <option value="admin">Administrador (Dr. Méndez)</option>
+                <option value="veterinario">Veterinario</option>
+                <option value="recepcionista">Recepcionista</option>
+            </select>
+            
+            <label for="password">Contraseña:</label>
+            <input type="password" id="password" value="12345" disabled>
+            <small>(Contraseña deshabilitada para el prototipo)</small>
+            
+            <button type="submit">Ingresar</button>
+        </form>
+    </div>
+
+    <script src="assets/js/core/auth.js"></script>
+</body>
+</html>

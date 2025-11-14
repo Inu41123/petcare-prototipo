@@ -1,0 +1,90 @@
+<div class="container-fluid">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h1 class="h3 mb-0 text-gray-800">
+            <i class="bi bi-calendar3 me-2"></i> Agenda de Citas
+        </h1>
+        <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modalNuevaCita">
+            <i class="bi bi-plus-lg me-1"></i> Nueva Cita
+        </button>
+    </div>
+
+    <div class="card shadow-sm">
+        <div class="card-header bg-light">
+            <h6 class="m-0 font-weight-bold text-primary">Vista Semanal</h6>
+        </div>
+        <div class="card-body">
+            <p>Aquí iría un componente de calendario o agenda visual.</p>
+            <p>Para este prototipo, simularemos una lista de citas del día:</p>
+            
+            <h5 class="mt-4">Citas para Hoy (Simuladas)</h5>
+            <div id="lista-citas-hoy" class="list-group">
+                <div class="list-group-item">
+                    <div class="d-flex w-100 justify-content-between">
+                        <h5 class="mb-1">10:00 AM - "Firulais" (Dueño: Juan Pérez)</h5>
+                        <small>Consulta General</small>
+                    </div>
+                    <p class="mb-1">Veterinario: Dr. Alanis</p>
+                    <small class="text-muted">ID Cita: 1</small>
+                </div>
+                <div class="list-group-item">
+                    <div class="d-flex w-100 justify-content-between">
+                        <h5 class="mb-1">11:00 AM - "Mishifu" (Dueña: Maria López)</h5>
+                        <small>Vacunación</small>
+                    </div>
+                    <p class="mb-1">Veterinario: Dra. Salas</p>
+                    <small class="text-muted">ID Cita: 2</small>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="modalNuevaCita" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Agendar Nueva Cita</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            
+            <form id="form-nueva-cita">
+                <div class="modal-body">
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <label for="cita-paciente" class="form-label">Paciente (Mascota)</label>
+                            <input type="text" class="form-control" id="cita-paciente" placeholder="Nombre de la mascota" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label for="cita-dueno" class="form-label">Dueño</label>
+                            <input type="text" class="form-control" id="cita-dueno" placeholder="Nombre del dueño" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label for="cita-fecha" class="form-label">Fecha</label>
+                            <input type="date" class="form-control" id="cita-fecha" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label for="cita-hora" class="form-label">Hora</label>
+                            <input type="time" class="form-control" id="cita-hora" required>
+                        </div>
+                        <div class="col-12">
+                            <label for="cita-motivo" class="form-label">Motivo de la Consulta</label>
+                            <textarea class="form-control" id="cita-motivo" rows="3" placeholder="Ej. Vacunación, consulta general..."></textarea>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+                    <button type="submit" class="btn btn-primary">Guardar Cita</button>
+                </div>
+                <form id="form-nueva-cita">
+    <div class="modal-body">
+        <input type="hidden" id="cita-edit-id">
+        
+    </div>
+    <div class="modal-footer">
+        </div>
+</form>
+            </form>
+        </div>
+    </div>
+</div>
